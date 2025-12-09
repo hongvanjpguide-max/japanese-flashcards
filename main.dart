@@ -1,22 +1,18 @@
+
 import 'package:flutter/material.dart';
-import 'screens/home_screen.dart';
 
 void main() {
-  runApp(const JapaneseFlashcardsApp());
+  runApp(MyApp());
 }
 
-class JapaneseFlashcardsApp extends StatelessWidget {
-  const JapaneseFlashcardsApp({super.key});
-
+class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Japanese Flashcards',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.red),
-        useMaterial3: true,
+      home: Scaffold(
+        appBar: AppBar(title: Text('Japanese Flashcards')),
+        body: Center(child: Text('Hello Japanese Flashcards')),
       ),
-      home: const HomeScreen(),
     );
   }
 }
